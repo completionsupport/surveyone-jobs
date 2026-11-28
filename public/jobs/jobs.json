@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T03:00:48.393186Z",
+  "generatedAt": "2026-11-28T13:26:12.104233Z",
   "expiryDays": 45,
-  "totalJobs": 1972,
+  "totalJobs": 1970,
   "jobs": [
     {
       "id": "75a58231b7ec400309450200431f09c4fed1cf85e3ee87942474e1c8b766cbdc",
@@ -39971,42 +39971,6 @@
       "remote": false,
       "countryCode": "AE",
       "countryName": "United Arab Emirates"
-    },
-    {
-      "id": "696b86d1e927297b725c7f070cf518d391f7cb9ebd282a30904c9d0d1206becb",
-      "title": "Senior Product Designer, Platform (Geospatial)",
-      "company": "Planet",
-      "location": "Berlin, Germany",
-      "city": "",
-      "country": "",
-      "category": "GIS / Geospatial",
-      "postedAt": "2026-10-14T09:36:03Z",
-      "discoveredAt": "2026-10-14T13:48:17.974036Z",
-      "expiresAt": null,
-      "source": "Planet Geospatial Careers",
-      "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/planetlabs/jobs",
-      "applyUrl": "https://job-boards.greenhouse.io/planetlabs/jobs/8276031",
-      "description": "",
-      "employmentType": "",
-      "remote": false
-    },
-    {
-      "id": "194799dc5d92a524befc92ea75e690130b23e77b610cb53d76e04f53091bf76e",
-      "title": "Senior Product Designer, Platform (Geospatial)",
-      "company": "Planet",
-      "location": "Haarlem, Netherlands",
-      "city": "",
-      "country": "",
-      "category": "GIS / Geospatial",
-      "postedAt": "2026-10-14T09:36:01Z",
-      "discoveredAt": "2026-10-14T13:48:17.974036Z",
-      "expiresAt": null,
-      "source": "Planet Geospatial Careers",
-      "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/planetlabs/jobs",
-      "applyUrl": "https://job-boards.greenhouse.io/planetlabs/jobs/8278543",
-      "description": "",
-      "employmentType": "",
-      "remote": false
     },
     {
       "id": "f54f0f653679935bf1c2b1ba838a252f378fd4281efa6564940fb7408c8bf6d5",
