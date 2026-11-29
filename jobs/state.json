@@ -9435,7 +9435,6 @@
     "0d5541b4d8df3035a95334c3d321b4d2436b0e6e7b124463fda96adce89b9ab6",
     "0f0f7cec1d57a1d228ba4b13503b33b536487136af3b8bcdd8e4cca640122bfb",
     "0fe479455da9fb9c7879d8114bd476f3dd8786885e8ca08f211fb653b2ed54b2",
-    "112afd1351b0e90bf2ccdbd4c37627bdc4cfb5f24af31c5e6a00fb9e78af0145",
     "119e5af30fa629144dbc156eec7d57b92bfb25896a9922d7900e4439a5c0533c",
     "1703040de92fdbfd002dad3460e3d65e5bd0ed34406017ab5387567f1896cb4d",
     "1750dbb13d337083c82c30124e951cee95adeac0da5b9facd16d5b84980c215f",
@@ -10070,7 +10069,7 @@
     "798bfbd330e977b56d1aa9316630b3fb41064e53145798700e82b4b034abc660": "2026-11-04T00:39:09.907921Z",
     "8b2c1fef854a4f6c48aa84074bd5016d1acfd4a47e4908d2a7de4d0d67d8603f": "2026-11-04T00:39:09.907921Z",
     "80a0140bba5fb598c452e586e23eb543c853f37e1b2086516bcd09b1e31a6f7a": "2026-11-04T00:39:09.907921Z",
-    "a4bd7cc4f168c9da2ed82705d8e9e80be70a489119df395e3d9b3c05a544980a": "2026-11-14T15:09:43.257873Z",
+    "a4bd7cc4f168c9da2ed82705d8e9e80be70a489119df395e3d9b3c05a544980a": "2026-11-29T03:05:16.095707Z",
     "dde162b441ffb32c9ce549142b39a6c0b54fcfbece04246e28c886387248fd91": "2026-11-26T13:59:01.153984Z",
     "dac76bb046eded33bfd1c68413c814ec8356fc83cc7ebce9ecab23adb6ebe950": "2026-11-13T17:49:46.362641Z",
     "f03dc40e43885396733aedd41bf581cd8fa1c7cc097c2aa1e45a754aff7a4526": "2026-11-14T06:37:55.530379Z",
@@ -10091,12 +10090,12 @@
     "11e74b30fb68bad9ec6ebe2ba5a26fb5ce2e0fd6392196cd486d61a113bd0596": "2026-11-05T06:57:03.565653Z",
     "e651bf74d9cdc4da3c4d77f2d1fe3a187fe75354b2af22f8b10cccd0152e87b5": "2026-11-05T06:57:03.565653Z",
     "11d051142567044458ed35872cdd89f9316000d408bd66657f630180f672f1b5": "2026-11-05T06:57:03.565653Z",
-    "9590555e507b20ab6364eccccf732582a84e8317dafafaecaebd01370928e7b2": "2026-11-14T15:09:43.257873Z",
+    "9590555e507b20ab6364eccccf732582a84e8317dafafaecaebd01370928e7b2": "2026-11-29T03:05:16.095707Z",
     "29cba29dc1c145ae799afa761a9d2ef0c99a8c30c8d581494a3dd7aff56a524b": "2026-11-14T15:09:43.257873Z",
-    "6b583668102668b466978cdefed4348a8bfc73453a60c55414930ceaa14fc585": "2026-11-14T15:09:43.257873Z",
-    "012983ad5e1e42229eda0d7d64ac67b0f3568b160d4fada2a2afcd1f00194329": "2026-11-14T15:09:43.257873Z",
+    "6b583668102668b466978cdefed4348a8bfc73453a60c55414930ceaa14fc585": "2026-11-29T03:05:16.095707Z",
+    "012983ad5e1e42229eda0d7d64ac67b0f3568b160d4fada2a2afcd1f00194329": "2026-11-29T03:05:16.095707Z",
     "e5e78110b5eff29709eb2a3a0e0bcf6cfa7690b6feb2e6818a73e5ee33bb8d9d": "2026-11-05T16:31:19.901619Z",
-    "d359c6f6979b5ea84b8ae91c41b6539681301087d77ce745e5e83f3f157aefa8": "2026-11-05T16:31:19.901619Z",
+    "d359c6f6979b5ea84b8ae91c41b6539681301087d77ce745e5e83f3f157aefa8": "2026-11-29T03:05:16.095707Z",
     "7673f8d3138fcd8e4d1d27b5d00c8571f807abb2fdd90278acc36092ff00f7e4": "2026-11-05T16:31:19.901619Z",
     "7de3079620bddb1b471a7582870c8f142d59b5e841863e8169f56967db65beec": "2026-11-05T16:31:19.901619Z",
     "02e4b7503cfa58be298d2baaa987c86216268989a9f9dd813a6b195677f58bb0": "2026-11-28T21:46:40.976020Z",
@@ -10370,7 +10369,10 @@
     "5a5c464d343261a889e82ddaf50d0892732551d1db45be5e49942917fbfb5ef4": "2026-11-28T13:11:11.395216Z",
     "c367435c0625a690833e726cc5ccc8ff46b0c3c48754021ceaed104fc4906242": "2026-11-28T13:11:11.395216Z",
     "f4919352b2e7c638071e08398274f317042cce6db934dad1b4f39fb4df307dcf": "2026-11-28T21:46:40.976020Z",
-    "a3430633013a32cf4ab84f3e8a4f20f9975ac6da4ba9c0639f525c931c67b5e8": "2026-11-28T21:46:40.976020Z"
+    "a3430633013a32cf4ab84f3e8a4f20f9975ac6da4ba9c0639f525c931c67b5e8": "2026-11-28T21:46:40.976020Z",
+    "72cca66712b0a988b56a7dec2849a26d8ec2bddd630b90b3a3e3c8ced93ca681": "2026-11-29T03:05:16.095707Z",
+    "11b850e6ab6ed200aa8a92f3a8b0c229b1eca1f18b2cb7ba1952a1d062684fa3": "2026-11-29T03:05:16.095707Z",
+    "bdda3980cb306df3239a40fb9ac7ba342d706b49d567d03316b316cd08d33b66": "2026-11-29T03:05:16.095707Z"
   },
   "firstDiscovered": {
     "a95151d997d8231266169e3055596ae3e695b585125cde822ae0f8c0da45472d": "2026-09-15T15:15:29.550527Z",
@@ -15642,8 +15644,8 @@
   "sourceHealth": {
     "Woolpert Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 113,
       "matchingRecords": 17,
@@ -15652,8 +15654,8 @@
     },
     "Atwell Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 202,
       "matchingRecords": 12,
@@ -15662,8 +15664,8 @@
     },
     "Lumos & Associates Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 22,
       "matchingRecords": 1,
@@ -15672,8 +15674,8 @@
     },
     "AMT Engineering Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 105,
       "matchingRecords": 2,
@@ -15682,8 +15684,8 @@
     },
     "Thomas & Hutton Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 122,
       "matchingRecords": 6,
@@ -15692,8 +15694,8 @@
     },
     "Lochmueller Group Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 32,
       "matchingRecords": 0,
@@ -15702,8 +15704,8 @@
     },
     "Beedie Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 12,
       "matchingRecords": 0,
@@ -15712,8 +15714,8 @@
     },
     "McAdams Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 79,
       "matchingRecords": 10,
@@ -15722,8 +15724,8 @@
     },
     "Parametrix Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 29,
       "matchingRecords": 1,
@@ -15732,8 +15734,8 @@
     },
     "MacKay Sposito Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 43,
       "matchingRecords": 8,
@@ -15742,8 +15744,8 @@
     },
     "Olsson Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 347,
       "matchingRecords": 16,
@@ -15752,8 +15754,8 @@
     },
     "AKS Engineering & Forestry Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 81,
       "matchingRecords": 0,
@@ -15762,8 +15764,8 @@
     },
     "Langan Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 571,
       "matchingRecords": 21,
@@ -15772,8 +15774,8 @@
     },
     "Decima International Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 42,
       "matchingRecords": 0,
@@ -15782,8 +15784,8 @@
     },
     "Jobicy Public Engineering Feed": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 100,
       "matchingRecords": 0,
@@ -15792,8 +15794,8 @@
     },
     "Jensen Hughes Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 172,
       "matchingRecords": 0,
@@ -15802,8 +15804,8 @@
     },
     "Morrison-Maierle Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 61,
       "matchingRecords": 3,
@@ -15812,18 +15814,18 @@
     },
     "Michels Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
-      "records": 619,
+      "records": 618,
       "matchingRecords": 16,
       "lastFailure": "2026-10-28T22:40:22.215778Z",
       "consecutiveFailures": 0
     },
     "SSC HR Solutions Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 149,
       "matchingRecords": 0,
@@ -15832,8 +15834,8 @@
     },
     "Hyde Park Developments Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 15,
       "matchingRecords": 0,
@@ -15842,8 +15844,8 @@
     },
     "Phasor Engineering Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 52,
       "matchingRecords": 17,
@@ -15852,8 +15854,8 @@
     },
     "LaBella Associates Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 304,
       "matchingRecords": 12,
@@ -15862,8 +15864,8 @@
     },
     "Label Your Data Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 42,
       "matchingRecords": 0,
@@ -15872,8 +15874,8 @@
     },
     "Eram Talent Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 1389,
       "matchingRecords": 1,
@@ -15882,8 +15884,8 @@
     },
     "JASARA PMC Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 144,
       "matchingRecords": 3,
@@ -15892,8 +15894,8 @@
     },
     "ICARDA Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 5,
       "matchingRecords": 0,
@@ -15902,8 +15904,8 @@
     },
     "International Water Management Institute Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 3,
       "matchingRecords": 0,
@@ -15912,8 +15914,8 @@
     },
     "Qiddiya Investment Company Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 274,
       "matchingRecords": 1,
@@ -15922,8 +15924,8 @@
     },
     "ABIS Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 99,
       "matchingRecords": 0,
@@ -15932,8 +15934,8 @@
     },
     "ABEC Egypt Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 0,
       "matchingRecords": 0,
@@ -15962,8 +15964,8 @@
     },
     "Devoteam Saudi Arabia Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 2,
       "matchingRecords": 2,
@@ -15972,8 +15974,8 @@
     },
     "Jobs for Humanity Survey Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 29,
       "matchingRecords": 1,
@@ -15982,8 +15984,8 @@
     },
     "Turner and Townsend Saudi Arabia Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 1,
       "matchingRecords": 0,
@@ -15992,8 +15994,8 @@
     },
     "SYSTRA Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 11,
       "records": 10,
       "matchingRecords": 8,
@@ -16002,8 +16004,8 @@
     },
     "AECOM Survey Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 7,
       "records": 920,
       "matchingRecords": 180,
@@ -16012,8 +16014,8 @@
     },
     "Egis Middle East Survey Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 7,
       "records": 146,
       "matchingRecords": 26,
@@ -16022,8 +16024,8 @@
     },
     "G Map Oman Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 2,
       "matchingRecords": 1,
@@ -16032,8 +16034,8 @@
     },
     "InfoGraph Jordan Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 3,
       "matchingRecords": 3,
@@ -16042,8 +16044,8 @@
     },
     "Alpha Electric Oman Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 1,
       "matchingRecords": 1,
@@ -16052,8 +16054,8 @@
     },
     "MIRA Construction Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 214,
       "matchingRecords": 1,
@@ -16062,8 +16064,8 @@
     },
     "Experts Plus Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 164,
       "matchingRecords": 0,
@@ -16073,71 +16075,71 @@
     "Parsons Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-15T01:58:15.094515Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 28,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 29,
       "errorType": "HTTPError"
     },
     "AtkinsRealis Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-15T22:55:51.354611Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 27,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 28,
       "errorType": "HTTPError"
     },
     "JLL Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-14T20:46:22.848381Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 29,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 30,
       "errorType": "HTTPError"
     },
     "KBR Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-14T20:46:22.848381Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 29,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 30,
       "errorType": "HTTPError"
     },
     "Surbana Jurong and SMEC Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-15T22:55:51.354611Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 27,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 28,
       "errorType": "HTTPError"
     },
     "Trimble Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-14T20:46:22.848381Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 29,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 30,
       "errorType": "HTTPError"
     },
     "Fugro Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-15T22:55:51.354611Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 27,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 28,
       "errorType": "HTTPError"
     },
     "Amentum Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-15T22:55:51.354611Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 27,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 28,
       "errorType": "HTTPError"
     },
     "IRTH UAE Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 16,
       "matchingRecords": 0,
@@ -16147,15 +16149,15 @@
     "Rise Geo UAE Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-19T10:27:52.687588Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 20,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 21,
       "errorType": "ValueError"
     },
     "Stantec Survey Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 2,
       "records": 92,
       "matchingRecords": 86,
@@ -16164,8 +16166,8 @@
     },
     "GHD Global Survey Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 10,
       "records": 67,
       "matchingRecords": 4,
@@ -16174,8 +16176,8 @@
     },
     "Punjab Land Records Authority Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 2,
       "records": 18,
       "matchingRecords": 6,
@@ -16184,8 +16186,8 @@
     },
     "Fosad Nigeria Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 14,
       "matchingRecords": 0,
@@ -16194,8 +16196,8 @@
     },
     "Kenya National Highways Authority Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 2,
       "matchingRecords": 0,
@@ -16204,8 +16206,8 @@
     },
     "Orbital Africa Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 8,
       "matchingRecords": 5,
@@ -16214,8 +16216,8 @@
     },
     "GeoDev Kenya Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 0,
       "matchingRecords": 0,
@@ -16224,8 +16226,8 @@
     },
     "Hassan Allam Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 5,
       "matchingRecords": 0,
@@ -16235,15 +16237,15 @@
     "Pakistan National Job Portal": {
       "status": "failed",
       "lastSuccess": "2026-11-05T06:57:03.565653Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 44,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 45,
       "errorType": "SSLError"
     },
     "Karachi Water and Sewerage Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 1,
       "matchingRecords": 0,
@@ -16253,47 +16255,47 @@
     "ACCIONA Global Survey Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-15T22:55:51.354611Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 27,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 28,
       "errorType": "HTTPError"
     },
     "SLR Consulting Survey Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-15T01:58:15.094515Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 28,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 29,
       "errorType": "HTTPError"
     },
     "World Food Programme Geospatial Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-15T22:55:51.354611Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 27,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 28,
       "errorType": "HTTPError"
     },
     "Ferrovial Survey Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-15T22:55:51.354611Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 27,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 28,
       "errorType": "HTTPError"
     },
     "Westgold Survey Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-15T01:58:15.094515Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 28,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 29,
       "errorType": "HTTPError"
     },
     "Planet Geospatial Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 102,
       "matchingRecords": 0,
@@ -16302,8 +16304,8 @@
     },
     "BlackSky Geospatial Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 39,
       "matchingRecords": 0,
@@ -16312,8 +16314,8 @@
     },
     "ASCOM Egypt Survey Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 10,
       "matchingRecords": 1,
@@ -16322,8 +16324,8 @@
     },
     "ECG Egypt and Gulf Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 197,
       "matchingRecords": 4,
@@ -16333,15 +16335,15 @@
     "Globe24-7 Mining Survey Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-23T14:50:23.486426Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 11,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 12,
       "errorType": "ValueError"
     },
     "Talent360 Egypt Engineering Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 537,
       "matchingRecords": 2,
@@ -16350,8 +16352,8 @@
     },
     "Assystem Middle East Survey Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 7,
       "records": 98,
       "matchingRecords": 8,
@@ -16360,8 +16362,8 @@
     },
     "Dar Al Riyadh Egypt and Saudi Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 359,
       "matchingRecords": 19,
@@ -16370,8 +16372,8 @@
     },
     "alfanar and DAR Engineering Saudi Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 2,
       "records": 17,
       "matchingRecords": 0,
@@ -16380,8 +16382,8 @@
     },
     "BESIX Middle East Survey Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 7,
       "records": 41,
       "matchingRecords": 6,
@@ -16400,18 +16402,18 @@
     },
     "BlackStone eIT Egypt and Gulf GIS Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
-      "records": 141,
+      "records": 138,
       "matchingRecords": 0,
       "lastFailure": null,
       "consecutiveFailures": 0
     },
     "Hill International Egypt and Saudi Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 4,
       "records": 37,
       "matchingRecords": 0,
@@ -16420,8 +16422,8 @@
     },
     "Master-Works Saudi GIS Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 22,
       "matchingRecords": 0,
@@ -16430,8 +16432,8 @@
     },
     "Archirodon Egypt and Saudi Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 2,
       "records": 11,
       "matchingRecords": 0,
@@ -16440,8 +16442,8 @@
     },
     "KEO Middle East Survey Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 2,
       "records": 123,
       "matchingRecords": 2,
@@ -16450,8 +16452,8 @@
     },
     "Orascom Construction Egypt Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 3,
       "records": 0,
       "matchingRecords": 0,
@@ -16460,8 +16462,8 @@
     },
     "HanmiGlobal Saudi Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 50,
       "matchingRecords": 1,
@@ -16470,8 +16472,8 @@
     },
     "Advanced Roads and Development Saudi Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 1,
       "matchingRecords": 0,
@@ -16480,8 +16482,8 @@
     },
     "QSIT Egypt GIS Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 0,
       "matchingRecords": 0,
@@ -16490,8 +16492,8 @@
     },
     "Oceangate Egypt Survey Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 0,
       "matchingRecords": 0,
@@ -16500,8 +16502,8 @@
     },
     "BKF Engineers Survey Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 331,
       "matchingRecords": 18,
@@ -16510,8 +16512,8 @@
     },
     "Murphy Geospatial Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 38,
       "matchingRecords": 25,
@@ -16520,8 +16522,8 @@
     },
     "CARDINAL CIVIL RESOURCES Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 13,
       "matchingRecords": 9,
@@ -16530,8 +16532,8 @@
     },
     "Encompass Energy Services Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 23,
       "matchingRecords": 6,
@@ -16540,8 +16542,8 @@
     },
     "Singapore Public Service Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 3,
       "records": 44,
       "matchingRecords": 13,
@@ -16551,31 +16553,31 @@
     "Leidos Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-15T22:55:51.354611Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 27,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 28,
       "errorType": "HTTPError"
     },
     "Vantor / Maxar Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-26T13:59:01.153984Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 5,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 6,
       "errorType": "HTTPError"
     },
     "Primoris Renewable Energy Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 1,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 2,
       "errorType": "HTTPError"
     },
     "Apex Geomatics Construction Surveyors Ltd Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 7,
       "matchingRecords": 5,
@@ -16584,8 +16586,8 @@
     },
     "Atlas Surveying Inc Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 11,
       "matchingRecords": 8,
@@ -16595,15 +16597,15 @@
     "EllisDon Construction Services Inc. Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-15T22:55:51.354611Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 27,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 28,
       "errorType": "HTTPError"
     },
     "Fleming Engineering Inc Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 11,
       "matchingRecords": 5,
@@ -16613,15 +16615,15 @@
     "CACI Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-15T22:55:51.354611Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 27,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 28,
       "errorType": "HTTPError"
     },
     "Modern Geographic Technologies Corp Global Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 5,
       "matchingRecords": 5,
@@ -16629,19 +16631,17 @@
       "consecutiveFailures": 0
     },
     "Clark Construction Group, LLC Global Careers": {
-      "status": "healthy",
+      "status": "failed",
       "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "pages": 3,
-      "records": 1,
-      "matchingRecords": 1,
-      "lastFailure": "2026-11-28T02:45:47.680099Z",
-      "consecutiveFailures": 0
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 1,
+      "errorType": "HTTPError"
     },
     "Jones & DeMille Engineering Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 17,
       "matchingRecords": 4,
@@ -16651,23 +16651,23 @@
     "Airbus Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-25T00:50:42.237044Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 9,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 10,
       "errorType": "HTTPError"
     },
     "Booz Allen Hamilton Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-15T22:55:51.354611Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 27,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 28,
       "errorType": "HTTPError"
     },
     "Flatiron Construction Corp Global Careers": {
       "status": "partial",
       "lastSuccess": "2026-10-29T14:08:00.779084Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 4,
       "records": 3,
       "matchingRecords": 3,
@@ -16677,10 +16677,10 @@
     "Quanta Infrastructure Solutions Group, LLC Global Careers": {
       "status": "partial",
       "lastSuccess": "2026-10-29T14:07:58.138827Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "pages": 4,
-      "records": 3,
-      "matchingRecords": 3,
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "pages": 1,
+      "records": 0,
+      "matchingRecords": 0,
       "lastFailure": null,
       "consecutiveFailures": 0
     },
@@ -16790,8 +16790,8 @@
     },
     "SAIC Global Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 3,
       "records": 11,
       "matchingRecords": 5,
@@ -16800,8 +16800,8 @@
     },
     "Georgia Power Global Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 3,
       "records": 9,
       "matchingRecords": 1,
@@ -16811,63 +16811,63 @@
     "General Dynamics Information Technology Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-15T22:55:51.354611Z",
-      "lastFailure": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
-      "consecutiveFailures": 26,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 27,
       "errorType": "HTTPError"
     },
     "Invenergy LLC Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-17T22:27:51.787483Z",
-      "lastFailure": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
-      "consecutiveFailures": 23,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 24,
       "errorType": "HTTPError"
     },
     "Maricopa County Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-17T22:27:51.787483Z",
-      "lastFailure": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
-      "consecutiveFailures": 23,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 24,
       "errorType": "HTTPError"
     },
     "Penn Environmental & Remediation Inc. Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-15T22:55:51.354611Z",
-      "lastFailure": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
-      "consecutiveFailures": 26,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 27,
       "errorType": "HTTPError"
     },
     "Richland County Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-15T22:55:51.354611Z",
-      "lastFailure": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
-      "consecutiveFailures": 26,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 27,
       "errorType": "HTTPError"
     },
     "STV Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-15T22:55:51.354611Z",
-      "lastFailure": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
-      "consecutiveFailures": 26,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 27,
       "errorType": "HTTPError"
     },
     "Alcoa of Australia Limited Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-15T22:55:51.354611Z",
-      "lastFailure": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
-      "consecutiveFailures": 26,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 27,
       "errorType": "HTTPError"
     },
     "Aeva, Inc. Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 50,
       "matchingRecords": 6,
@@ -16876,8 +16876,8 @@
     },
     "True Environmental Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 52,
       "matchingRecords": 2,
@@ -16887,25 +16887,25 @@
     "Blattner Energy, LLC Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-15T22:55:51.354611Z",
-      "lastFailure": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
-      "consecutiveFailures": 26,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 27,
       "errorType": "HTTPError"
     },
     "Torc Robotics Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
-      "records": 50,
+      "records": 49,
       "matchingRecords": 1,
       "lastFailure": null,
       "consecutiveFailures": 0
     },
     "Citizens Energy Group Global Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 0,
       "matchingRecords": 0,
@@ -16914,8 +16914,8 @@
     },
     "Consor Engineers Global Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 2,
       "records": 1,
       "matchingRecords": 1,
@@ -16924,8 +16924,8 @@
     },
     "North American Construction Group Inc. Global Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 2,
       "records": 1,
       "matchingRecords": 1,
@@ -16934,10 +16934,10 @@
     },
     "Ramboll Global Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 7,
-      "records": 246,
+      "records": 244,
       "matchingRecords": 5,
       "lastFailure": null,
       "consecutiveFailures": 0
@@ -16945,15 +16945,15 @@
     "Caterpillar Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-22T02:18:00.604572Z",
-      "lastFailure": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
-      "consecutiveFailures": 13,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 14,
       "errorType": "HTTPError"
     },
     "Chloris Geospatial Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 1,
       "matchingRecords": 0,
@@ -16962,8 +16962,8 @@
     },
     "Leicestershire County Council Global Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 3,
       "records": 4,
       "matchingRecords": 0,
@@ -16972,8 +16972,8 @@
     },
     "WSP Global Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 10,
       "records": 63,
       "matchingRecords": 0,
@@ -16983,15 +16983,15 @@
     "Environmental Resources Management (ERM) Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-15T22:55:51.354611Z",
-      "lastFailure": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
-      "consecutiveFailures": 26,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 27,
       "errorType": "HTTPError"
     },
     "Strathcona County Global Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 3,
       "records": 0,
       "matchingRecords": 0,
@@ -17000,8 +17000,8 @@
     },
     "Mortenson Global Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 3,
       "records": 14,
       "matchingRecords": 10,
@@ -17010,8 +17010,8 @@
     },
     "Dallas County Global Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 3,
       "records": 2,
       "matchingRecords": 0,
@@ -17020,8 +17020,8 @@
     },
     "G Mining Ventures Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 93,
       "matchingRecords": 1,
@@ -17030,8 +17030,8 @@
     },
     "Shelby County Global Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 3,
       "records": 5,
       "matchingRecords": 2,
@@ -17040,8 +17040,8 @@
     },
     "Barnard Construction Company Global Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 3,
       "records": 2,
       "matchingRecords": 2,
@@ -17050,8 +17050,8 @@
     },
     "Kinsley Construction Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 38,
       "matchingRecords": 0,
@@ -17061,15 +17061,15 @@
     "Leonardo SpA Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-17T22:27:51.787483Z",
-      "lastFailure": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
-      "consecutiveFailures": 23,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 24,
       "errorType": "HTTPError"
     },
     "Maverick Engineering Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 2,
       "matchingRecords": 0,
@@ -17079,23 +17079,25 @@
     "Sawtooth Mining Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-18T07:39:10.022700Z",
-      "lastFailure": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
-      "consecutiveFailures": 22,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 23,
       "errorType": "HTTPError"
     },
     "State of North Carolina Careers": {
-      "status": "failed",
-      "lastSuccess": "2026-11-27T19:30:08.929131Z",
+      "status": "healthy",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "pages": 3,
+      "records": 6,
+      "matchingRecords": 0,
       "lastFailure": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
-      "consecutiveFailures": 2,
-      "errorType": "HTTPError"
+      "consecutiveFailures": 0
     },
     "Orla Mining Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 33,
       "matchingRecords": 2,
@@ -17105,41 +17107,39 @@
     "Portland General Electric Company Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-23T02:53:06.889657Z",
-      "lastFailure": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
-      "consecutiveFailures": 11,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 12,
       "errorType": "HTTPError"
     },
     "United Infrastructure Careers": {
-      "status": "healthy",
+      "status": "failed",
       "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
-      "pages": 3,
-      "records": 22,
-      "matchingRecords": 1,
-      "lastFailure": "2026-11-26T04:11:52.682538Z",
-      "consecutiveFailures": 0
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 1,
+      "errorType": "HTTPError"
     },
     "Washington County, Oregon Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-17T02:58:11.452194Z",
-      "lastFailure": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
-      "consecutiveFailures": 24,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 25,
       "errorType": "HTTPError"
     },
     "County of Weld Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-15T22:55:51.354611Z",
-      "lastFailure": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
-      "consecutiveFailures": 26,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 27,
       "errorType": "HTTPError"
     },
     "Maple Reinders Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 26,
       "matchingRecords": 0,
@@ -17149,15 +17149,15 @@
     "Xcel Energy Services Inc Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-16T18:39:07.881169Z",
-      "lastFailure": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
-      "consecutiveFailures": 25,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 26,
       "errorType": "HTTPError"
     },
     "Edge Construction Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T02:45:47.680099Z",
-      "lastAttempt": "2026-11-28T02:45:47.680099Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 4,
       "matchingRecords": 0,
@@ -17167,23 +17167,23 @@
     "ABB Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-23T14:50:23.486426Z",
-      "lastFailure": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
-      "consecutiveFailures": 10,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 11,
       "errorType": "HTTPError"
     },
     "Alberta Energy Regulator Careers": {
       "status": "failed",
       "lastSuccess": "2026-10-30T19:27:27.486088Z",
-      "lastFailure": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
-      "consecutiveFailures": 51,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 52,
       "errorType": "HTTPError"
     },
     "Aero Constructors Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T02:45:47.680099Z",
-      "lastAttempt": "2026-11-28T02:45:47.680099Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 5,
       "matchingRecords": 0,
@@ -17193,23 +17193,23 @@
     "AES Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-16T18:39:07.881169Z",
-      "lastFailure": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
-      "consecutiveFailures": 24,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 25,
       "errorType": "HTTPError"
     },
     "AGL Energy Limited Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-16T06:43:29.215381Z",
-      "lastFailure": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
-      "consecutiveFailures": 25,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 26,
       "errorType": "HTTPError"
     },
     "Ag Pro Construction, Inc. Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T02:45:47.680099Z",
-      "lastAttempt": "2026-11-28T02:45:47.680099Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 0,
       "matchingRecords": 0,
@@ -17219,15 +17219,15 @@
     "Albemarle U.S. Inc Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-16T06:43:29.215381Z",
-      "lastFailure": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
-      "consecutiveFailures": 25,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 26,
       "errorType": "HTTPError"
     },
     "Allen Engineering and Science, Inc. Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T02:45:47.680099Z",
-      "lastAttempt": "2026-11-28T02:45:47.680099Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 9,
       "matchingRecords": 0,
@@ -17236,8 +17236,8 @@
     },
     "Alliance Construction & Design Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T02:45:47.680099Z",
-      "lastAttempt": "2026-11-28T02:45:47.680099Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 6,
       "matchingRecords": 0,
@@ -17247,15 +17247,15 @@
     "Alliant Energy Corp Serv Inc Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-16T06:43:29.215381Z",
-      "lastFailure": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
-      "consecutiveFailures": 25,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 26,
       "errorType": "HTTPError"
     },
     "ALLY Construction Services Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T02:45:47.680099Z",
-      "lastAttempt": "2026-11-28T02:45:47.680099Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 17,
       "matchingRecords": 0,
@@ -17264,8 +17264,8 @@
     },
     "Alston Construction Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T02:45:47.680099Z",
-      "lastAttempt": "2026-11-28T02:45:47.680099Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 75,
       "matchingRecords": 2,
@@ -17274,8 +17274,8 @@
     },
     "Apex Structural Engineering Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T02:45:47.680099Z",
-      "lastAttempt": "2026-11-28T02:45:47.680099Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 8,
       "matchingRecords": 0,
@@ -17284,8 +17284,8 @@
     },
     "Bedrock Energy Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T02:45:47.680099Z",
-      "lastAttempt": "2026-11-28T02:45:47.680099Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 7,
       "matchingRecords": 0,
@@ -17294,8 +17294,8 @@
     },
     "Brindley Engineering Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T02:45:47.680099Z",
-      "lastAttempt": "2026-11-28T02:45:47.680099Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 24,
       "matchingRecords": 0,
@@ -17304,8 +17304,8 @@
     },
     "Chestnut Carbon Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T02:45:47.680099Z",
-      "lastAttempt": "2026-11-28T02:45:47.680099Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 1,
       "matchingRecords": 0,
@@ -17314,8 +17314,8 @@
     },
     "Delta Airport Consultants Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T02:45:47.680099Z",
-      "lastAttempt": "2026-11-28T02:45:47.680099Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 5,
       "matchingRecords": 0,
@@ -17324,8 +17324,8 @@
     },
     "Elk Valley Resources Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T02:45:47.680099Z",
-      "lastAttempt": "2026-11-28T02:45:47.680099Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 34,
       "matchingRecords": 0,
@@ -17334,8 +17334,8 @@
     },
     "Fehr & Peers Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T02:45:47.680099Z",
-      "lastAttempt": "2026-11-28T02:45:47.680099Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 39,
       "matchingRecords": 0,
@@ -17344,8 +17344,8 @@
     },
     "Freedom Power Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T02:45:47.680099Z",
-      "lastAttempt": "2026-11-28T02:45:47.680099Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 14,
       "matchingRecords": 0,
@@ -17354,8 +17354,8 @@
     },
     "Laminar Projects Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 30,
       "matchingRecords": 0,
@@ -17364,8 +17364,8 @@
     },
     "Last Energy Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T02:45:47.680099Z",
-      "lastAttempt": "2026-11-28T02:45:47.680099Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 25,
       "matchingRecords": 0,
@@ -17374,8 +17374,8 @@
     },
     "Loft Orbital Solutions Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T02:45:47.680099Z",
-      "lastAttempt": "2026-11-28T02:45:47.680099Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 84,
       "matchingRecords": 0,
@@ -17384,8 +17384,8 @@
     },
     "Massachusetts School Building Authority Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T02:45:47.680099Z",
-      "lastAttempt": "2026-11-28T02:45:47.680099Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 6,
       "matchingRecords": 0,
@@ -17394,8 +17394,8 @@
     },
     "Milhouse Engineering and Construction, Inc. Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T02:45:47.680099Z",
-      "lastAttempt": "2026-11-28T02:45:47.680099Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 13,
       "matchingRecords": 0,
@@ -17404,8 +17404,8 @@
     },
     "ms consultants, inc. Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T02:45:47.680099Z",
-      "lastAttempt": "2026-11-28T02:45:47.680099Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 19,
       "matchingRecords": 2,
@@ -17414,8 +17414,8 @@
     },
     "North America Construction (1993) Ltd. - NAC Constructors Ltd. Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T02:45:47.680099Z",
-      "lastAttempt": "2026-11-28T02:45:47.680099Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 13,
       "matchingRecords": 0,
@@ -17424,8 +17424,8 @@
     },
     "Nexus Engineering Group Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T02:45:47.680099Z",
-      "lastAttempt": "2026-11-28T02:45:47.680099Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 26,
       "matchingRecords": 0,
@@ -17434,8 +17434,8 @@
     },
     "Pacifico Energy Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T02:45:47.680099Z",
-      "lastAttempt": "2026-11-28T02:45:47.680099Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 5,
       "matchingRecords": 0,
@@ -17444,8 +17444,8 @@
     },
     "Pivot Energy Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T02:45:47.680099Z",
-      "lastAttempt": "2026-11-28T02:45:47.680099Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 11,
       "matchingRecords": 0,
@@ -17454,8 +17454,8 @@
     },
     "Purple Land Management Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 59,
       "matchingRecords": 0,
@@ -17464,8 +17464,8 @@
     },
     "Reinventing Geospatial, Inc. (RGi) Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 16,
       "matchingRecords": 0,
@@ -17474,8 +17474,8 @@
     },
     "Sitetracker Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 7,
       "matchingRecords": 0,
@@ -17484,8 +17484,8 @@
     },
     "Skyline Construction Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 23,
       "matchingRecords": 0,
@@ -17494,8 +17494,8 @@
     },
     "Solar Landscape Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 18,
       "matchingRecords": 0,
@@ -17504,8 +17504,8 @@
     },
     "Stanley Consultants Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 86,
       "matchingRecords": 0,
@@ -17514,8 +17514,8 @@
     },
     "Terawatt Infrastructure Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 12,
       "matchingRecords": 0,
@@ -17524,8 +17524,8 @@
     },
     "Unison Infrastructure Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 13,
       "matchingRecords": 0,
@@ -17534,8 +17534,8 @@
     },
     "Valdes Architecture & Engineering Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 46,
       "matchingRecords": 1,
@@ -17544,8 +17544,8 @@
     },
     "Wade Trim Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 124,
       "matchingRecords": 3,
@@ -17554,8 +17554,8 @@
     },
     "Walker Consultants Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 45,
       "matchingRecords": 0,
@@ -17564,8 +17564,8 @@
     },
     "Wingtra AG Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 10,
       "matchingRecords": 0,
@@ -17575,23 +17575,23 @@
     "Woodard & Curran Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-18T07:39:10.022700Z",
-      "lastFailure": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
-      "consecutiveFailures": 22,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 23,
       "errorType": "ValueError"
     },
     "Aurecon Australasia Pty Ltd Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-19T20:44:59.784215Z",
-      "lastFailure": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
-      "consecutiveFailures": 18,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 19,
       "errorType": "HTTPError"
     },
     "A+ Gestion | Conception | Construction Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 13,
       "matchingRecords": 0,
@@ -17601,15 +17601,15 @@
     "Anglian Water Services Ltd Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-16T06:43:29.215381Z",
-      "lastFailure": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
-      "consecutiveFailures": 25,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 26,
       "errorType": "HTTPError"
     },
     "Bailey-Harris Construction Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 2,
       "matchingRecords": 0,
@@ -17619,31 +17619,31 @@
     "Baker Hughes Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-16T06:43:29.215381Z",
-      "lastFailure": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
-      "consecutiveFailures": 25,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 26,
       "errorType": "HTTPError"
     },
     "City of Baltimore Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-26T23:03:07.449477Z",
-      "lastFailure": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
-      "consecutiveFailures": 3,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 4,
       "errorType": "HTTPError"
     },
     "BayWa r.e. Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-16T06:43:29.215381Z",
-      "lastFailure": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
-      "consecutiveFailures": 25,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 26,
       "errorType": "HTTPError"
     },
     "Bennett Engineering Services Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 4,
       "matchingRecords": 0,
@@ -17653,15 +17653,15 @@
     "Bernalillo County Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-26T23:03:07.449477Z",
-      "lastFailure": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
-      "consecutiveFailures": 3,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 4,
       "errorType": "HTTPError"
     },
     "Beryl Project Engineering Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 2,
       "matchingRecords": 0,
@@ -17670,8 +17670,8 @@
     },
     "Bacon Farmer Workman\\/Marcum Engineering Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 3,
       "matchingRecords": 0,
@@ -17680,8 +17680,8 @@
     },
     "BGC Engineering Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 35,
       "matchingRecords": 0,
@@ -17690,8 +17690,8 @@
     },
     "BHS Construction Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 12,
       "matchingRecords": 0,
@@ -17701,15 +17701,15 @@
     "Bird Construction Group Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-16T06:43:29.215381Z",
-      "lastFailure": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
-      "consecutiveFailures": 25,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 26,
       "errorType": "HTTPError"
     },
     "Blackstone Energy Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 2,
       "matchingRecords": 0,
@@ -17718,8 +17718,8 @@
     },
     "BluMetric Environmental Inc. Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 12,
       "matchingRecords": 0,
@@ -17729,15 +17729,15 @@
     "Brookhaven Science Associates, LLC Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-26T23:03:07.449477Z",
-      "lastFailure": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
-      "consecutiveFailures": 3,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 4,
       "errorType": "HTTPError"
     },
     "Absher Construction Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 17,
       "matchingRecords": 0,
@@ -17746,8 +17746,8 @@
     },
     "Australian Energy Market Operator Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 2,
       "matchingRecords": 0,
@@ -17756,8 +17756,8 @@
     },
     "Aypa Power Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 14,
       "matchingRecords": 0,
@@ -17766,8 +17766,8 @@
     },
     "Brightcore Energy Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 7,
       "matchingRecords": 0,
@@ -17776,8 +17776,8 @@
     },
     "Caddell Construction Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 61,
       "matchingRecords": 0,
@@ -17786,8 +17786,8 @@
     },
     "Carbon Direct Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 2,
       "matchingRecords": 0,
@@ -17797,15 +17797,15 @@
     "Carbonfuture Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-27T19:30:08.929131Z",
-      "lastFailure": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
-      "consecutiveFailures": 1,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 2,
       "errorType": "ValueError"
     },
     "Climate Corps Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 1,
       "matchingRecords": 0,
@@ -17814,8 +17814,8 @@
     },
     "Clearway Energy Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 56,
       "matchingRecords": 0,
@@ -17824,8 +17824,8 @@
     },
     "Copia Power Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 5,
       "matchingRecords": 0,
@@ -17834,8 +17834,8 @@
     },
     "Dome Construction Corporation Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 18,
       "matchingRecords": 0,
@@ -17844,8 +17844,8 @@
     },
     "Edged Infrastructure Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 3,
       "matchingRecords": 0,
@@ -17854,8 +17854,8 @@
     },
     "Endeavour. Inspired Infrastructure. Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 3,
       "matchingRecords": 0,
@@ -17864,8 +17864,8 @@
     },
     "Energy Solutions - USA Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 8,
       "matchingRecords": 0,
@@ -17874,8 +17874,8 @@
     },
     "Environmental Science Associates Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 26,
       "matchingRecords": 0,
@@ -17884,8 +17884,8 @@
     },
     "Geometrics Engineering Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 1,
       "matchingRecords": 0,
@@ -17894,8 +17894,8 @@
     },
     "GeoTek Operations Limited Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 26,
       "matchingRecords": 0,
@@ -17904,8 +17904,8 @@
     },
     "Hanwha Energy USA Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 2,
       "matchingRecords": 0,
@@ -17914,8 +17914,8 @@
     },
     "Hanwha Renewables Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 0,
       "matchingRecords": 0,
@@ -17924,8 +17924,8 @@
     },
     "Hatch Contracts Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 2,
       "matchingRecords": 0,
@@ -17934,8 +17934,8 @@
     },
     "Holder Construction Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 297,
       "matchingRecords": 0,
@@ -17944,8 +17944,8 @@
     },
     "INGENIOUS.BUILD Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 2,
       "matchingRecords": 0,
@@ -17954,8 +17954,8 @@
     },
     "jrmconstructionmanagementllc Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 46,
       "matchingRecords": 0,
@@ -17964,8 +17964,8 @@
     },
     "Kairos Power Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 85,
       "matchingRecords": 0,
@@ -17974,8 +17974,8 @@
     },
     "keeleyconstruction Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 63,
       "matchingRecords": 0,
@@ -17984,8 +17984,8 @@
     },
     "landdesign Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 12,
       "matchingRecords": 0,
@@ -17994,8 +17994,8 @@
     },
     "lobergconstruction Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 12,
       "matchingRecords": 0,
@@ -18004,8 +18004,8 @@
     },
     "madisonenergyinfrastructure Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 12,
       "matchingRecords": 0,
@@ -18014,8 +18014,8 @@
     },
     "National Design Build Services Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 5,
       "matchingRecords": 0,
@@ -18024,8 +18024,8 @@
     },
     "NavVis Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 26,
       "matchingRecords": 0,
@@ -18034,8 +18034,8 @@
     },
     "newleafenergy Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 27,
       "matchingRecords": 0,
@@ -18044,8 +18044,8 @@
     },
     "origisenergy Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 13,
       "matchingRecords": 0,
@@ -18054,8 +18054,8 @@
     },
     "quinnevansarchitects Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 2,
       "matchingRecords": 0,
@@ -18064,8 +18064,8 @@
     },
     "Resource Environmental Solutions LLC Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 36,
       "matchingRecords": 0,
@@ -18074,8 +18074,8 @@
     },
     "Rhombus Power, Inc. Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 14,
       "matchingRecords": 0,
@@ -18084,8 +18084,8 @@
     },
     "sandiegocommunitypower Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 3,
       "matchingRecords": 0,
@@ -18094,8 +18094,8 @@
     },
     "sbenergy Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 60,
       "matchingRecords": 0,
@@ -18104,8 +18104,8 @@
     },
     "spire Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 23,
       "matchingRecords": 0,
@@ -18114,8 +18114,8 @@
     },
     "Sunnova Energy Corporation Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 2,
       "matchingRecords": 0,
@@ -18124,8 +18124,8 @@
     },
     "Triumvirate Environmental Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 153,
       "matchingRecords": 0,
@@ -18134,8 +18134,8 @@
     },
     "upriteconstruction Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 27,
       "matchingRecords": 0,
@@ -18144,8 +18144,8 @@
     },
     "urbansky Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 0,
       "matchingRecords": 0,
@@ -18154,8 +18154,8 @@
     },
     "Voltera Power Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 3,
       "matchingRecords": 0,
@@ -18164,8 +18164,8 @@
     },
     "watersystemsconsulting Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 7,
       "matchingRecords": 0,
@@ -18175,15 +18175,15 @@
     "Boliden Mineral AB Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-14T15:09:43.257873Z",
-      "lastFailure": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
-      "consecutiveFailures": 28,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 29,
       "errorType": "HTTPError"
     },
     "Bouten Construction Company Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 14,
       "matchingRecords": 0,
@@ -18192,8 +18192,8 @@
     },
     "Broccolini Construction Inc. Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 50,
       "matchingRecords": 0,
@@ -18203,15 +18203,15 @@
     "Brookfield Properties Multifamily LLC Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-26T23:03:07.449477Z",
-      "lastFailure": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
-      "consecutiveFailures": 3,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 4,
       "errorType": "HTTPError"
     },
     "Burdg-Dunham Construction Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 1,
       "matchingRecords": 0,
@@ -18220,8 +18220,8 @@
     },
     "BX Civil & Construction Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 7,
       "matchingRecords": 0,
@@ -18231,7 +18231,7 @@
     "Robertson Construction Group Global Careers": {
       "status": "partial",
       "lastSuccess": "2026-11-23T02:53:06.889657Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 4,
       "records": 3,
       "matchingRecords": 0,
@@ -18240,8 +18240,8 @@
     },
     "American Environmental Assessment Global Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 1,
       "matchingRecords": 0,
@@ -18250,8 +18250,8 @@
     },
     "Anglo American / De Beers Group Global Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 18,
       "matchingRecords": 0,
@@ -18260,8 +18260,8 @@
     },
     "Apex Clean Energy Global Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 13,
       "matchingRecords": 0,
@@ -18270,8 +18270,8 @@
     },
     "Artelia Global Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 7,
       "records": 17,
       "matchingRecords": 0,
@@ -18280,8 +18280,8 @@
     },
     "AWS Truepower Global Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 6,
       "matchingRecords": 0,
@@ -18290,8 +18290,8 @@
     },
     "BePe Construction bv Global Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 7,
       "matchingRecords": 0,
@@ -18300,8 +18300,8 @@
     },
     "City of American Canyon Global Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 2,
       "matchingRecords": 0,
@@ -18310,8 +18310,8 @@
     },
     "City of Americus Global Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 5,
       "matchingRecords": 0,
@@ -18320,8 +18320,8 @@
     },
     "City of Campbell River Global Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 6,
       "matchingRecords": 0,
@@ -18330,8 +18330,8 @@
     },
     "City of Fife Global Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 8,
       "matchingRecords": 0,
@@ -18340,8 +18340,8 @@
     },
     "City of San Antonio Global Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 9,
       "matchingRecords": 0,
@@ -18350,8 +18350,8 @@
     },
     "City of Stirling Global Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 8,
       "matchingRecords": 0,
@@ -18360,8 +18360,8 @@
     },
     "Clean Water Action Global Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 9,
       "matchingRecords": 0,
@@ -18370,8 +18370,8 @@
     },
     "Coffman Engineers, Inc. Global Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 7,
       "records": 29,
       "matchingRecords": 0,
@@ -18380,8 +18380,8 @@
     },
     "Contact Energy Global Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 10,
       "matchingRecords": 0,
@@ -18390,8 +18390,8 @@
     },
     "CTR Construction Corporation Global Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 1,
       "matchingRecords": 0,
@@ -18400,8 +18400,8 @@
     },
     "C & Z Construction Global Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 7,
       "matchingRecords": 0,
@@ -18410,8 +18410,8 @@
     },
     "Geo-Totaal Global Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 4,
       "matchingRecords": 1,
@@ -18420,8 +18420,8 @@
     },
     "Hume City Council Global Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 21,
       "matchingRecords": 0,
@@ -18430,8 +18430,8 @@
     },
     "Husk Power Systems Global Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 7,
       "matchingRecords": 0,
@@ -18591,9 +18591,9 @@
     "Centrica Services Ltd (UK) Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-16T18:39:07.881169Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 25,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 26,
       "errorType": "HTTPError"
     },
     "CGI Constructors Careers": {
@@ -18619,9 +18619,9 @@
     "Chevron Oronite Pte. Ltd. Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-26T23:03:07.449477Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 3,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 4,
       "errorType": "HTTPError"
     },
     "Choice One Engineering Careers": {
@@ -18657,41 +18657,41 @@
     "City of Gainesville Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-26T04:11:52.682538Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 5,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 6,
       "errorType": "HTTPError"
     },
     "City of Irvine Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-26T23:03:07.449477Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 3,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 4,
       "errorType": "HTTPError"
     },
     "City of Orlando Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-21T20:34:25.901916Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 13,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 14,
       "errorType": "HTTPError"
     },
     "City of Vancouver Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-16T06:43:29.215381Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 25,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 26,
       "errorType": "HTTPError"
     },
     "City of Ventura Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-23T14:50:23.486426Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 10,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 11,
       "errorType": "HTTPError"
     },
     "Civiltec Engineering, Inc Careers": {
@@ -18767,9 +18767,9 @@
     "Cubic Transportation Systems (Australia) Pty Limited Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-26T23:03:07.449477Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 3,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 4,
       "errorType": "HTTPError"
     },
     "Design Works Engineering Careers": {
@@ -18875,9 +18875,9 @@
     "Eiffage Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-08T22:13:42.075832Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 36,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 37,
       "errorType": "HTTPError"
     },
     "Badger Infrastructure Solutions Global Careers": {
@@ -18963,17 +18963,17 @@
     "Enbridge Inc. Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-14T15:09:43.257873Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 28,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 29,
       "errorType": "HTTPError"
     },
     "enercity AG Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-16T06:43:29.215381Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 25,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 26,
       "errorType": "HTTPError"
     },
     "ENLITE Management & Engineering GmbH Careers": {
@@ -19129,9 +19129,9 @@
     "FCC Environmental Services Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-27T19:30:08.929131Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 1,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 2,
       "errorType": "HTTPError"
     },
     "Fer-Pal Infrastructure Careers": {
@@ -19177,23 +19177,23 @@
     "First Quantum Minerals Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-16T06:43:29.215381Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 25,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 26,
       "errorType": "HTTPError"
     },
     "Fluence Energy GmbH Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-15T17:15:02.375294Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 1,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 2,
       "errorType": "HTTPError"
     },
     "Fort Myer Construction Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 4,
       "matchingRecords": 0,
@@ -19202,8 +19202,8 @@
     },
     "Fred Olivieri Construction Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 19,
       "matchingRecords": 0,
@@ -19212,8 +19212,8 @@
     },
     "FTK Construction Services Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 4,
       "matchingRecords": 0,
@@ -19222,8 +19222,8 @@
     },
     "Fulcro Engineering Services Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 4,
       "matchingRecords": 0,
@@ -19232,8 +19232,8 @@
     },
     "Galveston County Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 3,
       "records": 1,
       "matchingRecords": 0,
@@ -19242,8 +19242,8 @@
     },
     "Groundwater Environmental Management Services (GEMS) Inc. Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 1,
       "matchingRecords": 0,
@@ -19252,8 +19252,8 @@
     },
     "GEMTEC Consulting Engineers and Scientists Limited. Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 1,
       "records": 28,
       "matchingRecords": 0,
@@ -19273,25 +19273,25 @@
     "gensler Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-10-29T14:09:25.475920Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 54,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 55,
       "errorType": "HTTPError"
     },
     "Georg Fischer Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-21T03:15:22.429333Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 15,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 16,
       "errorType": "HTTPError"
     },
     "State of Georgia Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-19T00:28:28.409564Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 20,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 21,
       "errorType": "HTTPError"
     },
     "GeoScan, a T2ue Company Careers": {
@@ -19327,17 +19327,17 @@
     "GE Vernova Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-16T06:43:29.215381Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 25,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 26,
       "errorType": "HTTPError"
     },
     "TYLin / Global Infrastructure Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-16T06:43:29.215381Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 25,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 26,
       "errorType": "HTTPError"
     },
     "Global Energy Monitor Careers": {
@@ -19353,9 +19353,9 @@
     "RTX Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-16T06:43:29.215381Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 25,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 26,
       "errorType": "HTTPError"
     },
     "GLY Construction Careers": {
@@ -19371,9 +19371,9 @@
     "GOLDBECK Facility Services GmbH Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-15T17:15:02.375294Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 27,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 28,
       "errorType": "HTTPError"
     },
     "Grayback Forestry Careers": {
@@ -19419,17 +19419,17 @@
     "Gulfport Energy Corporation Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-16T06:43:29.215381Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 25,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 26,
       "errorType": "HTTPError"
     },
     "Hamilton County, Indiana Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-16T06:43:29.215381Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 25,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 26,
       "errorType": "HTTPError"
     },
     "Hammer Construction Careers": {
@@ -19443,14 +19443,12 @@
       "consecutiveFailures": 0
     },
     "Harris Local Government Solutions Inc. Global Careers": {
-      "status": "healthy",
+      "status": "failed",
       "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
-      "pages": 3,
-      "records": 0,
-      "matchingRecords": 0,
-      "lastFailure": "2026-11-28T02:45:47.680099Z",
-      "consecutiveFailures": 0
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 1,
+      "errorType": "HTTPError"
     },
     "Cheniere Energy Global Careers": {
       "status": "healthy",
@@ -19485,9 +19483,9 @@
     "Heidelberg Materials France Bétons S.a.s. Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-16T06:43:29.215381Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 25,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 26,
       "errorType": "HTTPError"
     },
     "hep energy GmbH Careers": {
@@ -19513,9 +19511,9 @@
     "Hinds County Board of Supervisors Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-16T06:43:29.215381Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 25,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 26,
       "errorType": "HTTPError"
     },
     "Holt Construction Corp Careers": {
@@ -19531,9 +19529,9 @@
     "Hull City Council Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-15T17:15:02.375294Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 27,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 28,
       "errorType": "HTTPError"
     },
     "BC Energy Regulator Global Careers": {
@@ -19569,9 +19567,9 @@
     "Imerys Performance Minerals Americas, Inc. Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-26T23:03:07.449477Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 3,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 4,
       "errorType": "HTTPError"
     },
     "Immel Construction Careers": {
@@ -19597,9 +19595,9 @@
     "Itron, Inc. Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-26T23:03:07.449477Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 3,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 4,
       "errorType": "HTTPError"
     },
     "JHL CONSTRUCTORS Careers": {
@@ -19615,9 +19613,9 @@
     "County of Kauai Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-26T23:03:07.449477Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 3,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 4,
       "errorType": "HTTPError"
     },
     "KCI Construction Careers": {
@@ -19643,9 +19641,9 @@
     "K+S Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-15T01:58:15.094515Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 28,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 29,
       "errorType": "HTTPError"
     },
     "Kuby Renewable Energy Careers": {
@@ -19691,9 +19689,9 @@
     "Las Vegas Valley Water District Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-16T18:39:07.881169Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 25,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 26,
       "errorType": "HTTPError"
     },
     "Massman Construction Co. Careers": {
@@ -19769,15 +19767,15 @@
     "Missoula County Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-15T17:15:02.375294Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 27,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 28,
       "errorType": "HTTPError"
     },
     "Monroe County Board of County Commissioners Global Careers": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 3,
       "records": 3,
       "matchingRecords": 0,
@@ -19787,17 +19785,17 @@
     "Mosaic Potash Esterhazy Limited Partnership Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-16T06:43:29.215381Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 25,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 26,
       "errorType": "HTTPError"
     },
     "Multnomah County Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-16T06:43:29.215381Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 25,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 26,
       "errorType": "HTTPError"
     },
     "Nelson Construction & Development Careers": {
@@ -19833,33 +19831,33 @@
     "Northrop Grumman Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-15T01:58:15.094515Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 28,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 29,
       "errorType": "HTTPError"
     },
     "National Geographic Society Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-16T06:43:29.215381Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 26,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 27,
       "errorType": "HTTPError"
     },
     "NiSource Corporate Services Co Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-16T06:43:29.215381Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 26,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 27,
       "errorType": "HTTPError"
     },
     "Northland Power Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-16T06:43:29.215381Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 26,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 27,
       "errorType": "HTTPError"
     },
     "Novetus Engineering Careers": {
@@ -19875,17 +19873,17 @@
     "Nueces County Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-16T06:43:29.215381Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 26,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 27,
       "errorType": "HTTPError"
     },
     "Oakland County Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-16T06:43:29.215381Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 26,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 27,
       "errorType": "HTTPError"
     },
     "Onsite Construction Group LLC Careers": {
@@ -19951,9 +19949,9 @@
     "Pima County Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-15T17:15:02.375294Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 27,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 28,
       "errorType": "HTTPError"
     },
     "PND Engineers Careers": {
@@ -20027,14 +20025,12 @@
       "consecutiveFailures": 0
     },
     "Sandvik (SMC Australia) Global Careers": {
-      "status": "healthy",
+      "status": "failed",
       "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
-      "pages": 3,
-      "records": 0,
-      "matchingRecords": 0,
-      "lastFailure": "2026-11-28T02:45:47.680099Z",
-      "consecutiveFailures": 0
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 1,
+      "errorType": "HTTPError"
     },
     "Sanjel Energy Services Inc Careers": {
       "status": "healthy",
@@ -20079,9 +20075,9 @@
     "Sarasota County Government Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-26T23:03:07.449477Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 3,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 4,
       "errorType": "HTTPError"
     },
     "Schmid & Rhodes Construction Careers": {
@@ -20107,9 +20103,9 @@
     "Pario Engineering and Environmental Sciences Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-15T17:15:02.375294Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 27,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 28,
       "errorType": "HTTPError"
     },
     "Scroggs Construction Services Careers": {
@@ -20135,9 +20131,9 @@
     "Shell Trinidad&Tobago ltd Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-15T17:15:02.375294Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 27,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 28,
       "errorType": "HTTPError"
     },
     "Shell Energy Operations Pty Ltd Global Careers": {
@@ -20191,14 +20187,12 @@
       "consecutiveFailures": 0
     },
     "TC Energy Careers": {
-      "status": "healthy",
+      "status": "failed",
       "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
-      "pages": 3,
-      "records": 2,
-      "matchingRecords": 0,
-      "lastFailure": "2026-11-28T02:45:47.680099Z",
-      "consecutiveFailures": 0
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 1,
+      "errorType": "HTTPError"
     },
     "terra infrastructure GmbH Careers": {
       "status": "healthy",
@@ -20221,14 +20215,12 @@
       "consecutiveFailures": 0
     },
     "Thales Careers": {
-      "status": "healthy",
+      "status": "failed",
       "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
-      "pages": 3,
-      "records": 3,
-      "matchingRecords": 0,
-      "lastFailure": "2026-11-28T02:45:47.680099Z",
-      "consecutiveFailures": 0
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 1,
+      "errorType": "HTTPError"
     },
     "Heritage Construction Materials Careers": {
       "status": "healthy",
@@ -20263,9 +20255,9 @@
     "Tarrant Regional Water District Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-15T17:15:02.375294Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 27,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 28,
       "errorType": "HTTPError"
     },
     "TSAC Engineering Careers": {
@@ -20291,9 +20283,9 @@
     "VELCO Vermont Electric Power Company, Inc. Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-15T17:15:02.375294Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 27,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 28,
       "errorType": "HTTPError"
     },
     "Ventana Construction Corporation Careers": {
@@ -20309,20 +20301,18 @@
     "Veolia ES (UK) Limited Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-15T17:15:02.375294Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 27,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 28,
       "errorType": "HTTPError"
     },
     "Walbec Group Careers": {
-      "status": "healthy",
+      "status": "failed",
       "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T13:11:11.395216Z",
-      "pages": 3,
-      "records": 3,
-      "matchingRecords": 0,
-      "lastFailure": "2026-11-28T02:45:47.680099Z",
-      "consecutiveFailures": 0
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 1,
+      "errorType": "HTTPError"
     },
     "Wales McLelland Construction Careers": {
       "status": "healthy",
@@ -20347,9 +20337,9 @@
     "County of Waupaca Global Careers": {
       "status": "failed",
       "lastSuccess": "2026-11-26T13:59:01.153984Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 4,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 5,
       "errorType": "HTTPError"
     },
     "WCG Construction Careers": {
@@ -20444,8 +20434,8 @@
     },
     "Arbetsförmedlingen JobTech Survey and GIS Jobs": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 8,
       "records": 63,
       "matchingRecords": 63,
@@ -20453,37 +20443,37 @@
       "consecutiveFailures": 0
     },
     "France Travail Survey and Geospatial Jobs": {
-      "status": "partial",
-      "lastSuccess": "2026-11-28T13:11:11.395216Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "pages": 22,
-      "records": 194,
-      "matchingRecords": 194,
+      "status": "healthy",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "pages": 13,
+      "records": 64,
+      "matchingRecords": 64,
       "lastFailure": "2026-11-28T02:45:47.680099Z",
       "consecutiveFailures": 0
     },
     "Canada Job Bank Verified Survey and Geomatics Jobs": {
       "status": "healthy",
-      "lastSuccess": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
+      "lastSuccess": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
       "pages": 6,
-      "records": 22,
-      "matchingRecords": 22,
+      "records": 21,
+      "matchingRecords": 21,
       "lastFailure": "2026-11-15T01:58:15.094515Z",
       "consecutiveFailures": 0
     },
     "GIS Career Hub Worldwide Jobs": {
       "status": "failed",
       "lastSuccess": "2026-11-12T00:49:05.693390Z",
-      "lastFailure": "2026-11-28T21:46:40.976020Z",
-      "lastAttempt": "2026-11-28T21:46:40.976020Z",
-      "consecutiveFailures": 33,
+      "lastFailure": "2026-11-29T03:05:16.095707Z",
+      "lastAttempt": "2026-11-29T03:05:16.095707Z",
+      "consecutiveFailures": 34,
       "errorType": "ValueError"
     }
   },
-  "sourceCursor": "ebcs.fa.em2.oraclecloud.com/hcmrestapi/resources/latest/recruitingcejobrequisitions",
+  "sourceCursor": "careers2-quanta.icims.com/sitemap.xml",
   "editorialFeed": {
-    "checkedAt": "2026-11-28T22:01:43.632660Z",
+    "checkedAt": "2026-11-29T03:20:17.888197Z",
     "status": "healthy",
     "activeJobs": 0
   },
@@ -20540,11 +20530,6 @@
       "https://giscareerhub.com/gis-jobs/location/israel?page=2",
       "https://giscareerhub.com/gis-jobs/location/denmark?page=2",
       "https://giscareerhub.com/gis-jobs/location/south-korea?page=2"
-    ],
-    "candidat.francetravail.fr/offres/recherche": [
-      "https://candidat.francetravail.fr/offres/recherche?motsCles=SIG&offresPartenaires=false&range=80-99&tri=1",
-      "https://candidat.francetravail.fr/offres/recherche?motsCles=geometre&offresPartenaires=false&range=120-139&tri=1",
-      "https://candidat.francetravail.fr/offres/recherche?motsCles=topographe&offresPartenaires=false&range=100-119&tri=1"
     ]
   }
 }
