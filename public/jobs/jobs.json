@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T23:17:27.249498Z",
+  "generatedAt": "2026-12-25T06:35:57.224750Z",
   "expiryDays": 45,
-  "totalJobs": 779,
+  "totalJobs": 778,
   "jobs": [
     {
       "id": "2ade1cc82ae2719f5f31aa899f0d5f66d4b49e02cabf3e99969fe83254d8d5ca",
@@ -15091,24 +15091,6 @@
       "remote": false,
       "countryCode": "FR",
       "countryName": "France"
-    },
-    {
-      "id": "6663cfaea960be9d84bafb8c8f6399c464e9e258c35c477896d96ea68a912f8a",
-      "title": "GIS Developer (Option to Underfill)",
-      "company": "Las Vegas Valley Water District",
-      "location": "Molasky Corporate Center",
-      "city": "Molasky Corporate Center",
-      "country": "",
-      "category": "GIS / Geospatial",
-      "postedAt": null,
-      "discoveredAt": "2026-11-10T04:10:06.150916Z",
-      "expiresAt": null,
-      "source": "Las Vegas Valley Water District Careers",
-      "sourceUrl": "https://lvvwd.wd1.myworkdayjobs.com/wday/cxs/lvvwd/LVVWDWaterJobs/jobs?search=surveyor&offset=0",
-      "applyUrl": "https://lvvwd.wd1.myworkdayjobs.com/en-US/LVVWDWaterJobs/job/Molasky-Corporate-Center/GIS-Developer_R0003620",
-      "description": "",
-      "employmentType": "",
-      "remote": false
     },
     {
       "id": "aece5283de2d2c15f24d530f2e7c7ac1b85086df04472e4fcc6efc3fe1b07c8e",
