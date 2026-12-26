@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T11:18:01.736513Z",
+  "generatedAt": "2026-12-26T17:58:37.746945Z",
   "expiryDays": 45,
-  "totalJobs": 760,
+  "totalJobs": 759,
   "jobs": [
     {
       "id": "50ffd5c285d506e257443c5cffc0aa6cff33d5c8d439dc116f33359ce0b73e26",
@@ -14715,26 +14715,6 @@
       "remote": false,
       "countryCode": "US",
       "countryName": "United States"
-    },
-    {
-      "id": "53808dbc98bbfdf7857dcdfae917cda519c873f1a53f9a4970d394444e38bcad",
-      "title": "Technicien / Géomaticien / Cartographe / Sigiste (H/F)",
-      "company": "SIG CARTO SERVICES",
-      "location": "21 - Dijon",
-      "city": "Dijon",
-      "country": "FR",
-      "category": "GIS / Geospatial",
-      "postedAt": null,
-      "discoveredAt": "2026-11-11T17:55:44.077551Z",
-      "expiresAt": null,
-      "source": "France Travail Survey and Geospatial Jobs",
-      "sourceUrl": "https://candidat.francetravail.fr/offres/recherche?motsCles=geometre&offresPartenaires=false&range=0-19&tri=1",
-      "applyUrl": "https://candidat.francetravail.fr/offres/recherche/detail/216HFJS",
-      "description": "Employer: SIG CARTO SERVICES\n; Workplace: 21 - Dijon; Contract: CDI\n - Temps plein; Source publication label: Publié il y a 21 jours; Read the complete official advert and application instructions using the source link.",
-      "employmentType": "CDI\n - Temps plein",
-      "remote": false,
-      "countryCode": "FR",
-      "countryName": "France"
     },
     {
       "id": "aece5283de2d2c15f24d530f2e7c7ac1b85086df04472e4fcc6efc3fe1b07c8e",
