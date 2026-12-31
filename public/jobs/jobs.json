@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T01:21:50.914473Z",
+  "generatedAt": "2026-12-31T09:48:12.432956Z",
   "expiryDays": 45,
   "totalJobs": 738,
   "jobs": [
@@ -383,6 +383,26 @@
       "remote": false,
       "countryCode": "US",
       "countryName": "United States"
+    },
+    {
+      "id": "aef5f106c116ee8e56721a80820b9eeb396696337343b3436d1d0f86d0898f4d",
+      "title": "Civil Inspector (infrastructure) / Land Surveyor",
+      "company": "GHD",
+      "location": "Abu Dhabi, United Arab Emirates",
+      "city": "Abu Dhabi",
+      "country": "AE",
+      "category": "Land Surveying",
+      "postedAt": "2026-12-31T00:00:00Z",
+      "discoveredAt": "2026-12-31T09:33:11.878349Z",
+      "expiresAt": null,
+      "source": "GHD Global Survey Careers",
+      "sourceUrl": "https://ejov.fa.ca2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.workLocation%2CrequisitionList.otherWorkLocations%2CrequisitionList.secondaryLocations&finder=findReqs%3BsiteNumber%3DCX%2Climit%3D25%2Coffset%3D0%2Ckeyword%3Dsurveyor",
+      "applyUrl": "https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/29951",
+      "description": "",
+      "employmentType": "",
+      "remote": false,
+      "countryCode": "AE",
+      "countryName": "United Arab Emirates"
     },
     {
       "id": "9ca25d707515eac8b439a5d44c72457f4fccae5f5ce1dcaaa89f9f65d53b6cde",
@@ -10360,26 +10380,6 @@
       "applyUrl": "https://candidat.francetravail.fr/offres/recherche/detail/216ZVJF",
       "description": "Employer: TEAM EMPLOI\n; Workplace: 89 - Auxerre; Contract: Intérim\n - Temps plein; Source publication label: Publié il y a 21 jours Soyez parmi les 1ers à postuler; Read the complete official advert and application instructions using the source link.",
       "employmentType": "Intérim\n - Temps plein",
-      "remote": false,
-      "countryCode": "FR",
-      "countryName": "France"
-    },
-    {
-      "id": "ecbdb8e0c307d35e1bbcffd45dc4472be5e8a75308a8dffab2b3768370090844",
-      "title": "Technicien Géomètre-Topographe & Détection de réseaux (H/F)",
-      "company": "ADRÉ Réseaux",
-      "location": "77 - Champs-sur-Marne",
-      "city": "Champs-sur-Marne",
-      "country": "FR",
-      "category": "Land Surveying",
-      "postedAt": null,
-      "discoveredAt": "2026-11-30T15:38:58.443142Z",
-      "expiresAt": null,
-      "source": "France Travail Survey and Geospatial Jobs",
-      "sourceUrl": "https://candidat.francetravail.fr/offres/recherche?motsCles=geometre&offresPartenaires=false&range=0-19&tri=1",
-      "applyUrl": "https://candidat.francetravail.fr/offres/recherche/detail/216ZGJL",
-      "description": "Employer: ADRÉ Réseaux\n; Workplace: 77 - Champs-sur-Marne; Contract: CDI\n - Temps plein; Source publication label: Publié il y a 16 jours; Read the complete official advert and application instructions using the source link.",
-      "employmentType": "CDI\n - Temps plein",
       "remote": false,
       "countryCode": "FR",
       "countryName": "France"
